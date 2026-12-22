@@ -101,7 +101,11 @@ python input/generate.py --check && python input/design/make_design.py --check &
 
 **验证环境与「干净环境」定义**：Windows 11 x64（无容器）、Python 3.14.0、pytest 9.2.0、Playwright 1.62.0（自带 Chromium 151 headless）、Pillow 12.1.1、`offline=True` 断网上下文、全新 clone/解压目录、无额外环境变量与本地缓存。`evidence/tests.txt` 记录本地实跑（42 passed）与 fresh clone 实跑（42 passed）；`evidence/fresh-clone.txt` 为 fresh clone 原始输出。
 
-**跨环境说明（为什么未跑 Linux/macOS/Firefox/WebKit）**：本机为 Windows 11 + Chromium 151，无 Linux/macOS 与 Firefox/WebKit 运行环境；任务要求本机等价实跑、不要求 Docker/CI，因此如实声明未跑而不伪造记录。参考成品为纯静态 HTML/CSS/JS（无平台相关代码）；验收方在 Linux/macOS 复跑只需执行上方「一步判定」命令（Linux 用 `python3`/`pip` 对应解释器），预期同样 `42 passed`；Firefox/WebKit 未纳入自动断言（`tests/` 只驱动 Chromium），若需跨浏览器验收，请按 §二 最小验收手动核对。自动断言与人工核对的范围见 `SOURCES.md` §4。
+**测试实现与复核命令**：动画/播放/打断/中帧断言用 Playwright Clock（`install → pause_at → run_for`）推进虚拟时钟，读取 `body[data-anim-t]` 校验 easeOutCubic 进度；标记/飘带/静态层为几何与属性断言；数据表/无障碍为 DOM 断言。复核命令：`python input/generate.py --check`（数据逐字节）、`python input/design/make_design.py --check`（设计稿逐字节）、`python tests/dump_oracle.py`（重建 oracle）、`python tests/capture_evidence.py`（重建截图/导出/渲染图/identify）、`python tests/manifest.py --check`（清单）。
+
+**跨环境说明（为什么未跑 Linux/macOS/Firefox/WebKit）**：本机为 Windows 11 + Chromium 151，无 Linux/macOS 与 Firefox/WebKit 运行环境；任务要求本机等价实跑、不要求 Docker/CI，因此如实声明未跑而不伪造记录。参考成品为纯静态 HTML/CSS/JS（无平台相关代码）；验收方在 Linux/macOS 复跑只需执行上方「一步判定」命令（Linux 用 `python3`/`pip` 对应解释器），预期同样 `42 passed`；Firefox/WebKit 未纳入自动断言（`tests/` 只驱动 Chromium）。
+
+**跨环境最小冒烟（Linux/macOS 或 Firefox/WebKit，验收方可选手动）**：`git clone` 后无需 Node/构建/安装依赖，直接以对应浏览器打开 `reference/index.html`（或 `python3 -m http.server 8046 --bind 127.0.0.1` 后访问 `http://127.0.0.1:8046/reference/`），按 §二「最小启动验收」5 步核对六 KPI、五视图切换/选中/导出与 Network 面板（只应有 5 个本地文件、零外部请求、零控制台报错）；像素级差异以 `tokens.json`、`design-notes.md` 与结构断言为准。自动断言仍只针对 Chromium（如实声明，不伪造其他环境运行记录）。
 
 **交付与工期**：仓库已就绪，中标即可验收；正式交付后 24h 内交最终包，2 天内完成 1 轮修订。修改边界：验收后 1 轮内、属本 brief 范围的缺陷免费返工；新增轮次、换主题/数据、加导出格式或后端按 0.15 人日/项（$5.70 净价）另计；已交付不二次收费。
 
