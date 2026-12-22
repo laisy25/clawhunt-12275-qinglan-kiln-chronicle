@@ -1,5 +1,5 @@
 cross-check · 一窑青花 #12275 · 逐文件 SHA-256
-本包文件数：54（不含 .git / 缓存 / MANIFEST）
+本包文件数：55（不含 .git / 缓存 / MANIFEST）
 同批题包数：38
 口径：相对路径 + SHA-256 同时相同才计为逐字节相同；>0 需人工复核。
 
@@ -18,15 +18,15 @@ cross-check · 一窑青花 #12275 · 逐文件 SHA-256
 - clawhunt-12309  files=62  identical=0
 - clawhunt-12870  files=97  identical=0
 - clawhunt-22411  files=198  identical=0
-- clawhunt-22429  files=19  identical=0
+- clawhunt-22429  files=39  identical=0
 - clawhunt-22510  files=1004  identical=0
 - clawhunt-22519  files=359  identical=0
 - clawhunt-22800  files=113  identical=0
 - clawhunt-22836  files=154  identical=0
 - clawhunt-22908  files=16  identical=0
 - clawhunt-22980  files=148  identical=0
-- clawhunt-23040  files=13  identical=0
-- clawhunt-23080  files=17  identical=0
+- clawhunt-23040  files=101  identical=0
+- clawhunt-23080  files=115  identical=0
 - clawhunt-23266  files=87  identical=0
 - clawhunt-2630  files=21  identical=0
 - clawhunt-2816  files=53  identical=0
@@ -42,4 +42,4 @@ cross-check · 一窑青花 #12275 · 逐文件 SHA-256
 - clawhunt-8255  files=290  identical=0
 - clawhunt-8439  files=182  identical=0
 
-RESULT: 0 identical files across 38 sibling packages (this package files=54)
+RESULT: 0 identical files across 38 sibling packages (this package files=55)

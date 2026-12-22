@@ -8,7 +8,7 @@
 - 本机：**Windows 11 x64**（无容器环境）、Python 3.14.0、pytest 9.2.0、Playwright 1.62.0（Chromium 151 headless）、Pillow 12.1.1；`offline=True` 断网上下文、`file://` 直开。
 - 实跑：`python -m pytest -q` → **42 passed**（11 项题包/数据/文档 + 31 项离线 Playwright）；fresh clone 复核 **42 passed**（见 `evidence/tests.txt`、`evidence/fresh-clone.txt`）。
 - 复现：`input/generate.py --check`（4 个文件一致）、`input/design/make_design.py --check`（2 个设计稿一致）、`tests/manifest.py --check`（清单一致）、`tests/dump_oracle.py`、`tests/capture_evidence.py`、`tests/cross_check.py` 均通过（见 `evidence/repro.txt`）。
-- 去重：对 37 个同批题包逐文件 SHA-256 比对 **0 个相同**（`evidence/cross-check.txt`）；与 #12277 / #12278 三列指纹均不同。
+- 去重：对 38 个同批题包逐文件 SHA-256 比对 **0 个相同**（`evidence/cross-check.txt`）；与 #12277 / #12278 三列指纹均不同。
 - 未验证（如实声明）：Linux / macOS、Firefox / WebKit、真机、**Docker** / 云 CI（本机无容器、任务不要求）；屏幕阅读器仅按 ARIA 规范与 DOM 断言验证；视觉气质需人工对照设计稿。
 
 ## 关键读数（全部可由 `tests/oracle.py` 从原始数据复算）

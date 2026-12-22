@@ -37,7 +37,7 @@
 
 - 三列指纹（`identify.py`）：`brief = SHA-256(brief.md)`；`data = SHA-256(kilns.json || meta.json || firings.csv)`；`key = SHA-256(brief_hex + data_hex)`；任一相同即判重复。
 - 逐文件比对（`tests/cross_check.py`）：对 `deliveries/` 下全部 `clawhunt-*` 同批题包做相对路径 + SHA-256 比对；路径与哈希同时相同才计入；`evidence/cross-check.txt` 记录逐包文件数、相同数与 `RESULT`。
-- 本轮实跑：对 37 个同批题包（`../clawhunt-*`）逐文件比对，**0 个逐字节相同**；与 `#12277`（潮汐年鉴）、`#12278`（票房解剖）的三列指纹均不同（`evidence/identify.txt`、`evidence/cross-check.txt`）。
+- 本轮实跑：对 38 个同批题包（`../clawhunt-*`）逐文件比对，**0 个逐字节相同**；与 `#12277`（潮汐年鉴）、`#12278`（票房解剖）的三列指纹均不同（`evidence/identify.txt`、`evidence/cross-check.txt`）。
 - 说明：同系列共用「单页离线数据故事 + 96/72 标记五视图连续变形 + 导出 SVG/CSV」的题目形态与通用工程约定（无外链、严格 CSP、独立 oracle、Playwright 离线测试）；
   这些是题型约定而非内容复制；题面、数据、视图家族、几何、交互细节、配色与全部代码为独立编写。
 

@@ -6,3 +6,6 @@
 ..........................................                               [100%]
 42 passed in 196.94s (0:03:16)
 
+[2] fresh clone 复核（commit 08dcdc4；命令 python -m pytest -q；原始记录见 evidence/fresh-clone.txt）
+..........................................                               [100%]
+42 passed in 189.07s (0:03:09)

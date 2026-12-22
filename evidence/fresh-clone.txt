@@ -1,0 +1,11 @@
+一窑青花 · fresh clone 复核（evidence/fresh-clone.txt）
+clone：https://github.com/laisy25/clawhunt-12275-qinglan-kiln-chronicle （commit 08dcdc4；Windows 11 x64 + Python 3.14.0 + pytest 9.2.0 + Playwright 1.62.0 + Chromium 151，offline=True）
+$ python input/generate.py --check
+OK: input/data/* 与 reference/data.js 均与生成器一致（4 个文件）
+$ python input/design/make_design.py --check
+[ok] 设计稿与参考成品默认视图逐字节一致（2 个文件）
+$ python tests/manifest.py --check
+[ok] MANIFEST.sha256 与磁盘一致（54 个文件）
+$ python -m pytest -q
+..........................................                               [100%]
+42 passed in 189.07s (0:03:09)
