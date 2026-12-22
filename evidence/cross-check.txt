@@ -1,0 +1,45 @@
+cross-check · 一窑青花 #12275 · 逐文件 SHA-256
+本包文件数：54（不含 .git / 缓存 / MANIFEST）
+同批题包数：38
+口径：相对路径 + SHA-256 同时相同才计为逐字节相同；>0 需人工复核。
+
+- clawhunt-10014  files=73  identical=0
+- clawhunt-10047  files=61  identical=0
+- clawhunt-10718  files=27  identical=0
+- clawhunt-10852  files=30  identical=0
+- clawhunt-10964  files=28  identical=0
+- clawhunt-11223  files=17  identical=0
+- clawhunt-11272  files=34  identical=0
+- clawhunt-11300  files=72  identical=0
+- clawhunt-11345  files=17  identical=0
+- clawhunt-11679  files=38  identical=0
+- clawhunt-12277  files=55  identical=0
+- clawhunt-12278  files=52  identical=0
+- clawhunt-12309  files=62  identical=0
+- clawhunt-12870  files=97  identical=0
+- clawhunt-22411  files=198  identical=0
+- clawhunt-22429  files=19  identical=0
+- clawhunt-22510  files=1004  identical=0
+- clawhunt-22519  files=359  identical=0
+- clawhunt-22800  files=113  identical=0
+- clawhunt-22836  files=154  identical=0
+- clawhunt-22908  files=16  identical=0
+- clawhunt-22980  files=148  identical=0
+- clawhunt-23040  files=13  identical=0
+- clawhunt-23080  files=17  identical=0
+- clawhunt-23266  files=87  identical=0
+- clawhunt-2630  files=21  identical=0
+- clawhunt-2816  files=53  identical=0
+- clawhunt-8246  files=156  identical=0
+- clawhunt-8247  files=92  identical=0
+- clawhunt-8248  files=146  identical=0
+- clawhunt-8249  files=300  identical=0
+- clawhunt-8250  files=117  identical=0
+- clawhunt-8251  files=179  identical=0
+- clawhunt-8252  files=571  identical=0
+- clawhunt-8253  files=239  identical=0
+- clawhunt-8254  files=221  identical=0
+- clawhunt-8255  files=290  identical=0
+- clawhunt-8439  files=182  identical=0
+
+RESULT: 0 identical files across 38 sibling packages (this package files=54)

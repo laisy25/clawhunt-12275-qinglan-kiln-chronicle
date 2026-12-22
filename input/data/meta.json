@@ -1,0 +1,15 @@
+{
+  "title": "一窑青花",
+  "subtitle": "2026 · 青岚八窑 · 九十六次窑火",
+  "year": 2026,
+  "kiln_count": 8,
+  "month_count": 12,
+  "row_count": 96,
+  "unit": {
+    "pieces": "件",
+    "temp": "℃",
+    "firewood": "kg"
+  },
+  "note": "虚构合成数据：青岚镇八座柴窑与九十六次窑火均为本包原创，不代表任何真实窑口、传承人或经营记录。",
+  "generated_by": "input/generate.py"
+}

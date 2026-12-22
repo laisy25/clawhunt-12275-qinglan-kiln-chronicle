@@ -1,0 +1,7 @@
+一窑青花 · 题目指纹（identify.py）
+brief = bded4a954a456c77116e82ff461be43bfdb69e6b3e927e0bb7cd8646f1e5ae06
+data  = c025b7577b8cd15e21bff01c9c7d5c6462cfc04df2258d7d504d04ba438a9bfb
+key   = 18e3489fda9a1e511396d789e4ef666d70c800739796afe2a87b54089ff36f14
+
+口径：brief = SHA-256(brief.md)；data = SHA-256(kilns.json || meta.json || firings.csv)；key = SHA-256(brief_hex + data_hex)。
+跨包比对见 evidence/cross-check.txt（逐文件 SHA-256）。

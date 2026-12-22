@@ -1,0 +1,76 @@
+{
+  "kilns": [
+    {
+      "id": "k1",
+      "name": "青岚窑",
+      "short": "青岚",
+      "type": "龙窑",
+      "master": "沈望舒",
+      "specialty": "青花缠枝",
+      "since": 1998
+    },
+    {
+      "id": "k2",
+      "name": "松烟窑",
+      "short": "松烟",
+      "type": "阶级窑",
+      "master": "陆听松",
+      "specialty": "青花山水",
+      "since": 1987
+    },
+    {
+      "id": "k3",
+      "name": "听泉窑",
+      "short": "听泉",
+      "type": "葫芦窑",
+      "master": "许知白",
+      "specialty": "青花翎毛",
+      "since": 2004
+    },
+    {
+      "id": "k4",
+      "name": "半山窑",
+      "short": "半山",
+      "type": "馒头窑",
+      "master": "周半山",
+      "specialty": "青花折枝",
+      "since": 1993
+    },
+    {
+      "id": "k5",
+      "name": "赤石窑",
+      "short": "赤石",
+      "type": "蛋形窑",
+      "master": "郑赤石",
+      "specialty": "青花人物",
+      "since": 2011
+    },
+    {
+      "id": "k6",
+      "name": "竹坞窑",
+      "short": "竹坞",
+      "type": "鸡笼窑",
+      "master": "林竹坞",
+      "specialty": "青花云龙",
+      "since": 2008
+    },
+    {
+      "id": "k7",
+      "name": "鹿鸣窑",
+      "short": "鹿鸣",
+      "type": "龙窑",
+      "master": "顾鹿鸣",
+      "specialty": "青花博古",
+      "since": 1996
+    },
+    {
+      "id": "k8",
+      "name": "陶然窑",
+      "short": "陶然",
+      "type": "馒头窑",
+      "master": "陶一然",
+      "specialty": "青花岁寒",
+      "since": 2001
+    }
+  ]
+}

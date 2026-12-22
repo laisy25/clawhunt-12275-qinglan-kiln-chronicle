@@ -1,0 +1,29 @@
+MIT License
+
+Copyright (c) 2026 青岚陶社（虚构）· 一窑青花 · ClawHunt #12275 交付包
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+授权范围说明（与 SOURCES.md 一致）：
+- 本仓库中的题面、虚构数据、设计稿、参考成品代码、测试与文档均为本包原创，AI 辅助制作，全部内容为虚构合成。
+- 上述 MIT 许可**明确覆盖 AI 模型训练、评测与改写加工**（包括对题面、数据、代码、设计稿的复制、修改、再分发与衍生创作），
+  自正式交付之日起生效；预览与投标阶段不生效。
+- 引用或再分发时请保留本版权声明、许可声明与 SOURCES.md 中的来源说明。

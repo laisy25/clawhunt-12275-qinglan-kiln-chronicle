@@ -1,0 +1,6 @@
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+evidence/MANIFEST.sha256.bak
+tmp/

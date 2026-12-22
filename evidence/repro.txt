@@ -1,0 +1,31 @@
+一窑青花 · 2026 青岚八窑柴烧档案 — 复现输出（evidence/repro.txt）
+环境：Windows 11 x64 · Python 3.14.0 · 离线
+重建：python tests/dump_oracle.py / python tests/capture_evidence.py / python tests/manifest.py（见 README §五）
+
+$ python input/generate.py --check
+OK: input/data/* 与 reference/data.js 均与生成器一致（4 个文件）
+(exit 0)
+
+$ python input/design/make_design.py --check
+[ok] 设计稿与参考成品默认视图逐字节一致（2 个文件）
+(exit 0)
+
+$ python tests/cross_check.py --out evidence/cross-check.txt
+Traceback (most recent call last):
+  File "C:\Users\36315\Documents\deepseek-harness\default-workspace\deliveries\clawhunt-12275\tests\cross_check.py", line 83, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\36315\Documents\deepseek-harness\default-workspace\deliveries\clawhunt-12275\tests\cross_check.py", line 65, in main
+    theirs = digest(d)
+  File "C:\Users\36315\Documents\deepseek-harness\default-workspace\deliveries\clawhunt-12275\tests\cross_check.py", line 42, in digest
+    out[rel] = hashlib.sha256(path.read_bytes()).hexdigest()
+                              ~~~~~~~~~~~~~~~^^
+  File "C:\Users\36315\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 782, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\36315\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 776, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\36315\\Documents\\deepseek-harness\\default-workspace\\deliveries\\clawhunt-22429\\.tmp\\v1-49640-1797929680207\\DawnGraphiteCache\\data_0'
+(exit 1)
+

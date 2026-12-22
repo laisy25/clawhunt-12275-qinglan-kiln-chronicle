@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="一窑青花 · 2026 青岚八窑九十六次窑火：同一批 96 枚标记在窑膛、窑火、窑期、窑温、成色五种视图间连续变形的离线数据故事。全部数据为虚构合成，仅用于出题与评测。">
+  <title>一窑青花 · 2026 青岚八窑柴烧档案</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-ready="false" data-view="kiln" data-month="1" data-kiln="" data-animating="false" data-playing="false">
+  <a class="skip-link" href="#chart-card">跳到图表</a>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <span class="brand"><span class="brand-dot" aria-hidden="true"></span>陶烟录 · KILN CHRONICLE</span>
+        <span class="hero-tag">虚构数据 · 出题与评测专用</span>
+      </div>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <h1 class="hero-title">一窑青花<span class="hero-dot" aria-hidden="true">.</span></h1>
+          <p class="hero-sub">2026 · 青岚八窑 · 九十六次窑火 —— 从窑膛到成色，同一批 96 枚标记在五种视图间连续变形。</p>
+        </div>
+        <div class="seal" aria-label="丙午年印记" role="img"><span>丙</span><span>午</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="kpis" aria-label="年度总览">
+      <article class="kpi">
+        <p class="kpi-label">成品总数</p>
+        <p class="kpi-value" data-testid="kpi-good">—</p>
+        <p class="kpi-sub" data-testid="kpi-good-sub">—</p>
+      </article>
+      <article class="kpi">
+        <p class="kpi-label">加权成品率</p>
+        <p class="kpi-value" data-testid="kpi-yield">—</p>
+        <p class="kpi-sub" data-testid="kpi-yield-sub">—</p>
+      </article>
+      <article class="kpi">
+        <p class="kpi-label">窑变精品</p>
+        <p class="kpi-value" data-testid="kpi-special">—</p>
+        <p class="kpi-sub" data-testid="kpi-special-sub">—</p>
+      </article>
+      <article class="kpi">
+        <p class="kpi-label">单件柴耗</p>
+        <p class="kpi-value" data-testid="kpi-wood">—</p>
+        <p class="kpi-sub" data-testid="kpi-wood-sub">—</p>
+      </article>
+      <article class="kpi">
+        <p class="kpi-label">最高火温</p>
+        <p class="kpi-value" data-testid="kpi-temp">—</p>
+        <p class="kpi-sub" data-testid="kpi-temp-sub">—</p>
+      </article>
+      <article class="kpi kpi-champ">
+        <p class="kpi-label">窑魁 · 成品件数</p>
+        <p class="kpi-value" data-testid="kpi-champ">—</p>
+        <p class="kpi-sub" data-testid="kpi-champ-sub">—</p>
+      </article>
+    </section>
+
+    <section class="chart-card" id="chart-card" aria-labelledby="chart-title">
+      <div class="chart-top">
+        <div class="view-tabs" role="tablist" aria-label="图表视图" data-testid="view-tabs">
+          <button type="button" class="view-tab is-active" role="tab" id="tab-kiln" data-testid="view-tab" data-view="kiln" aria-selected="true" aria-controls="chart" tabindex="0">窑膛</button>
+          <button type="button" class="view-tab" role="tab" id="tab-smoke" data-testid="view-tab" data-view="smoke" aria-selected="false" aria-controls="chart" tabindex="-1">窑火</button>
+          <button type="button" class="view-tab" role="tab" id="tab-cycle" data-testid="view-tab" data-view="cycle" aria-selected="false" aria-controls="chart" tabindex="-1">窑期</button>
+          <button type="button" class="view-tab" role="tab" id="tab-heat" data-testid="view-tab" data-view="heat" aria-selected="false" aria-controls="chart" tabindex="-1">窑温</button>
+          <button type="button" class="view-tab" role="tab" id="tab-grade" data-testid="view-tab" data-view="grade" aria-selected="false" aria-controls="chart" tabindex="-1">成色</button>
+        </div>
+        <div class="chart-actions">
+          <button type="button" class="btn btn-play" data-testid="play-toggle" aria-pressed="false">▶ 播放</button>
+          <label class="speed-label">速度
+            <select data-testid="speed-select" aria-label="播放速度">
+              <option value="0.5">0.5×</option>
+              <option value="1" selected>1×</option>
+              <option value="2">2×</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="chart-head">
+        <div class="chart-head-copy">
+          <p class="chart-eyebrow" data-testid="view-eyebrow">视图 1 / 5</p>
+          <h2 class="chart-title" id="chart-title" data-testid="chart-title">窑膛 · 一月（第 1 窑）</h2>
+          <p class="chart-subtitle"><span data-testid="view-subtitle">八窑十二次 · 面积 ∝ 成品件数</span><span class="sep" aria-hidden="true">·</span><span data-testid="view-hint">—</span></p>
+        </div>
+        <p class="live-status" data-testid="live-status" aria-live="polite">—</p>
+      </div>
+
+      <div class="chart-wrap" data-testid="chart-wrap">
+        <svg id="chart" data-testid="chart" role="img" aria-labelledby="chart-svg-title" aria-describedby="chart-desc" width="960" height="470" viewBox="0 0 960 470">
+          <title id="chart-svg-title">一窑青花 · 五视图数据图</title>
+          <g id="static-layers" aria-hidden="true"></g>
+          <g id="band-layer" aria-hidden="true"></g>
+          <g id="ribbon-layer" aria-hidden="true"></g>
+          <g id="mark-layer"></g>
+          <g id="label-layer" aria-hidden="true"></g>
+        </svg>
+        <div class="tooltip" role="tooltip" data-testid="tooltip" hidden></div>
+      </div>
+      <p id="chart-desc" class="sr-only" aria-live="polite">数据图加载中。</p>
+
+      <div class="chart-controls">
+        <div class="month-group" role="radiogroup" aria-label="选择窑次（月份）" data-testid="month-group">
+          <button type="button" class="month-btn is-active" role="radio" data-testid="month-btn" data-month="1" aria-checked="true" tabindex="0">一月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="2" aria-checked="false" tabindex="-1">二月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="3" aria-checked="false" tabindex="-1">三月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="4" aria-checked="false" tabindex="-1">四月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="5" aria-checked="false" tabindex="-1">五月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="6" aria-checked="false" tabindex="-1">六月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="7" aria-checked="false" tabindex="-1">七月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="8" aria-checked="false" tabindex="-1">八月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="9" aria-checked="false" tabindex="-1">九月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="10" aria-checked="false" tabindex="-1">十月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="11" aria-checked="false" tabindex="-1">十一月</button>
+          <button type="button" class="month-btn" role="radio" data-testid="month-btn" data-month="12" aria-checked="false" tabindex="-1">十二月</button>
+        </div>
+        <div class="legend" data-testid="legend" aria-label="窑口图例"></div>
+      </div>
+    </section>
+
+    <div class="lower">
+      <section class="card profile-card" aria-labelledby="profile-title">
+        <div class="card-head">
+          <h2 id="profile-title">窑口档案</h2>
+          <span class="chip" data-testid="kiln-chip">窑魁</span>
+        </div>
+        <div class="kiln-detail" data-testid="kiln-detail"></div>
+      </section>
+      <div class="lower-side">
+        <section class="card insight-card" aria-labelledby="insight-title">
+          <h2 id="insight-title">本月看点</h2>
+          <p class="insight" data-testid="insight">—</p>
+        </section>
+        <section class="card export-card" aria-labelledby="export-title">
+          <h2 id="export-title">带走这一页</h2>
+          <div class="export-actions">
+            <button type="button" class="btn btn-primary" data-testid="export-svg">导出当前视图 SVG</button>
+            <button type="button" class="btn" data-testid="export-csv">导出数据 CSV</button>
+            <button type="button" class="btn" data-testid="copy-link">复制链接</button>
+          </div>
+          <p class="link-status" data-testid="link-status" role="status" aria-live="polite"></p>
+        </section>
+      </div>
+    </div>
+
+    <section class="card table-card" aria-labelledby="table-title">
+      <div class="card-head">
+        <h2 id="table-title">九十六次窑火 · 数据表</h2>
+        <button type="button" class="btn" data-testid="table-toggle" aria-expanded="false" aria-controls="data-table-wrap">展开数据表</button>
+      </div>
+      <div class="table-wrap" id="data-table-wrap" data-testid="data-table-wrap" hidden>
+        <table data-testid="data-table">
+          <thead><tr></tr></thead>
+          <tbody data-testid="table-body"></tbody>
+        </table>
+      </div>
+      <p class="note">行序：窑口 K1→K8 × 窑次 1→12。成品率 = 成品 ÷ 装烧；精品率 = 窑变精品 ÷ 成品；单件柴耗 = 松柴 ÷ 成品；离群按各窑 12 个成品率的 1.5×IQR 判定。缺陷品与未装烧件不在本表。</p>
+    </section>
+
+    <footer class="foot">
+      <p>一窑青花 · 2026 青岚八窑柴烧档案 ｜ 虚构合成数据与原创代码，仅用于出题、评测与训练；详见 <code>SOURCES.md</code> 与 <code>LICENSE</code>（MIT）。</p>
+      <p class="foot-meta">陶烟录 KILN CHRONICLE · 青岚陶社（虚构） · 96 窑次 · 2026</p>
+    </footer>
+  </main>
+
+  <div class="toast" data-testid="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
