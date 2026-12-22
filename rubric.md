@@ -84,6 +84,16 @@
 | 4 | 附素材来源与授权说明（覆盖训练并允许改写） | `SOURCES.md`、`LICENSE`（MIT）；全部原创/虚构；无外链/第三方库；严格 CSP | `test_sources_license_and_compliance`、`test_design_assets_and_tokens`、`test_offline_boot_no_network` |
 | 5 | 属指定场景与题型，不与其他单重复 | 场景=图表切换过渡；主题=青花柴烧档案；96 标记五视图连续变形；`evidence/cross-check.txt` 0 相同；`SOURCES.md` §3 差异表；三列指纹 | `test_identify_and_dedup`、`test_rubric_has_yes_no_items_in_three_families_and_test_mapping`、`test_data_reproducible_from_generator` |
 
+### 37 条 rubric 条目 → 5 条验收编号（显式映射）
+
+| 验收 | 对应 rubric 条目 |
+| --- | --- |
+| 1 四部分齐全、一个目录/仓库 | S1（四部分/一单一件）、S5（证据/清单可复现）、S7（环境与限制声明） |
+| 2 干净环境可运行、逐条对应需求 | V1–V8、F1–F11、Q1–Q11、S4（自包含/CSP/无外链） |
+| 3 rubric 对视觉/功能/定量各有是/否条件 | 37 条全部（V1–V8、F1–F11、Q1–Q11、S1–S7）的「判定」与「反例」两列 |
+| 4 素材来源与授权（覆盖训练并允许改写） | S2（来源/虚构声明）、S3（MIT 训练/评测/改写授权）、S4（无第三方/外链） |
+| 5 指定场景与题型、不与其他单重复 | S6（去重/差异）、S1（题型与四部分）、S5（生成器可复现） |
+
 ## 四、需求 → 用例映射（brief 章节）
 
 | brief 章节 | 关键契约 | 用例 |
